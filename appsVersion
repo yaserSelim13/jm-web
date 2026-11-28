@@ -6,5 +6,9 @@
   "lipguess": {
     "android": "1.0.8",
     "ios": "1.0.8"
+  },
+  "timeCalc": {
+    "android": "0.0.0",
+    "ios": "0.0.0"
   }
 }
